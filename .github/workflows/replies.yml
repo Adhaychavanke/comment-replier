@@ -1,0 +1,52 @@
+name: Comment replies
+
+on:
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = test tokens only, dry = write replies to DRYRUN.md, live = really reply, auto = use pages.json"
+        default: auto
+        type: choice
+        options: [auto, check, dry, live]
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: comment-replies
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    if: ${{ !endsWith(github.repository, '-template') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Reply to comments
+        env:
+          MODE: ${{ inputs.mode || 'auto' }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_TOKEN_LIMITLESS: ${{ secrets.META_TOKEN_LIMITLESS }}
+          META_TOKEN_RAZERITE: ${{ secrets.META_TOKEN_RAZERITE }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python replier.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "comment-bot"
+          git config user.email "comment-bot@users.noreply.github.com"
+          git add -A state CHECK.md DRYRUN.md REPLIES.md 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "comment bot state"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi

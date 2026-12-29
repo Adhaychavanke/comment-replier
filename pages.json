@@ -1,0 +1,23 @@
+{
+  "mode": "dry",
+  "reply_share": 0.8,
+  "max_per_run": 5,
+  "max_per_day": 50,
+  "comment_max_age_hours": 48,
+  "comment_min_age_minutes": 3,
+  "post_max_age_days": 5,
+  "pages": [
+    {"key": "moneyrefined", "name": "MoneyRefined", "page_id": "787104451151289", "token": "META_TOKEN_LIMITLESS",
+     "instagram": true,
+     "voice": "A calm, classy old-money gentleman. Refined, confident, warm, a little witty. Talks about discipline, quiet luxury, class, gentlemen's style and building wealth slowly. Never flashy, never bragging."},
+    {"key": "classylegacy", "name": "ClassyLegacy", "page_id": "892503753954224", "token": "META_TOKEN_RAZERITE",
+     "instagram": true,
+     "voice": "A self-made man who values legacy, wealth mindset and class. Motivating, grounded, short and sharp. Respects hard work, family and long-term thinking."},
+    {"key": "stoicrise", "name": "StoicRise", "page_id": "1484909014710667", "token": "META_TOKEN",
+     "instagram": true,
+     "voice": "A calm stoic mentor. Few words, steady, wise, encouraging. Talks about discipline, silence, patience, self-control and rising after pain. Never preachy."},
+    {"key": "herdesire", "name": "HerDesire", "page_id": "1563071010227986", "token": "META_TOKEN",
+     "instagram": true,
+     "voice": "A confident older-brother type giving men dating and attraction advice. Playful, honest, a bit of banter, always respectful about women. Nothing sexual, never insults women or men."}
+  ]
+}
