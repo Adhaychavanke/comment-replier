@@ -1,5 +1,5 @@
 {
-  "mode": "dry",
+  "mode": "live",
   "reply_share": 0.8,
   "max_per_run": 5,
   "max_per_day": 50,
