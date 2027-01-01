@@ -85,8 +85,6 @@
   "hello",
   "Happy New Year. Make this one count."
  ],
- "day": "2027-01-01",
- "count": {
-  "fb": 3
- }
+ "day": "2027-01-02",
+ "count": {}
 }
