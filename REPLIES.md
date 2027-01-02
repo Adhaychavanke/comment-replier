@@ -1,3 +1,13 @@
+# Replies - 02 Jan 2027 21:21 IST
+
+- MoneyRefined Facebook: 0 new comments, 0 replies today
+- MoneyRefined Instagram: "Ya casi 🙌" -> REPLY "Pronto será."
+- MoneyRefined Instagram: "I receive" -> REPLY "And so it begins."
+- MoneyRefined Instagram: 2 replies this run, 2 today
+- ClassyLegacy Facebook: 0 new comments, 2 replies today
+- StoicRise Facebook: 0 new comments, 2 replies today
+- HerDesire Facebook: 0 new comments, 0 replies today
+
 # Replies - 02 Jan 2027 20:37 IST
 
 - MoneyRefined Facebook: 0 new comments, 0 replies today
@@ -703,12 +713,4 @@
 
 - MoneyRefined Facebook: "ওঁ নমঃ শিবায় 🤍✨🙏" -> SKIP
 - MoneyRefined Facebook: "😘" -> SKIP
-- MoneyRefined Facebook: "Sound name" -> REPLY "An old jazz classic."
-- MoneyRefined Facebook: "" -> LIKE
-- MoneyRefined Facebook: "😘😘" -> SKIP
-- MoneyRefined Facebook: 1 replies this run, 1 today
-- MoneyRefined Instagram: 0 new comments, 0 replies today
-- ClassyLegacy Facebook: "https://whatsapp.com/channel/0029VbDnozFLSmbX218Uac1k" -> SKIP
-- ClassyLegacy Facebook: "ওঁ নমঃ শিবায় 🤍✨🔱🙏" -> SKIP
-- ClassyLegacy Facebook: "Hi" -> REPLY "hey"
-- ClassyLeg
+- MoneyRefine
